@@ -1,0 +1,8 @@
+services:
+  unoconv-api:
+    build: .
+    container_name: unoconv-api
+    ports:
+      - "8080:8080"
+    volumes:
+      - /tmp:/tmp
